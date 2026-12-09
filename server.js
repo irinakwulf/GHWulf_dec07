@@ -13,6 +13,7 @@ function requestHandler(req, res) {
     res.end('Good evening');
     return;
   }
+
   res.writeHead(404, { 'Content-Type': 'text/plain' });
   res.end('Not Found');
 }

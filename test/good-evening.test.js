@@ -32,6 +32,7 @@ test('GET /good-evening content type is exactly text/plain', async () => {
 test('GET /hello-world still returns Hello world', async () => {
   const response = await fetch(`${base}/hello-world`);
   assert.equal(response.status, 200);
+  assert.equal(response.headers.get('content-type'), 'text/plain');
   assert.equal(await response.text(), 'Hello world');
 });
 
